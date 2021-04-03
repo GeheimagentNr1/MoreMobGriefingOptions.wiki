@@ -1,0 +1,24 @@
+- As MobGriefing option is available:
+  - true: MobGriefing is allowed for the entity
+  - false: MobGriefing is disabled for the entity 
+  - default: The MobGriefing gamerule is used to allow or disable MobGriefing for the entity
+- MogGriefing option available for:
+  - blaze
+  - cow
+  - creeper
+  - ender_dragon
+  - enderman
+  - evoker
+  - fox
+  - ghast
+  - horse
+  - husk
+  - pig
+  - ravager
+  - rabbit
+  - sheep
+  - silverfish
+  - snow_golem
+  - villager
+  - wither
+  - zombie
