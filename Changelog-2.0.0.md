@@ -1,0 +1,4 @@
+- IMPORTANT: Changed COMMON config to SERVER config, the name changed from "moremobgriefingoptions.toml" to "moremobgriefingoptions-server.toml". The config can now can be found in the "serverconfig" directory in the "world" directory
+- Updated mod metadata
+- Now there will be generated config options for all registered entities.
+- Added "/mobgriefing list" command to list all mobGriefing options for Discord Integration
