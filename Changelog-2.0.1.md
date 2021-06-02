@@ -1,0 +1,1 @@
+- Fixed server crash occurring because of a NullPointerException on the EntityMobGriefingEvent
