@@ -1,0 +1,1 @@
+- Fix display test (Mod is not needed on client and server side.), because the mod is needed on server and client side, because command arguments are made to a registry since forge for 1.19.1.  
