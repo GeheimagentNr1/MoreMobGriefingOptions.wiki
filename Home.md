@@ -1,7 +1,7 @@
 Welcome to the More MobGriefing Options wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/more-mobgriefing-options).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/more-mobgriefing-options) and [Modrinth](https://modrinth.com/mod/more-mobgriefing-options).  
 
 ## Versions
 * [[1.X.X]]
